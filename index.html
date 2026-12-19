@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Sadiq M – Business Analyst, Enterprise Systems</title>
+<meta name="description" content="Business Analyst with 3.5 years across automotive and healthcare. Requirements, data analysis with SQL, UAT and process improvement.">
+<meta property="og:title" content="Mohammad Sadiq M – Business Analyst">
+<meta property="og:description" content="Requirements, data flows and enterprise systems across automotive and healthcare.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav"><a href="#top" class="brand">MS</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects-s">Projects</a><a href="#skills">Skills</a><a href="#ask">Ask</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero-t">
+    <p class="small">Bangalore, India</p>
+    <h1 id="name"></h1>
+    <p class="lead" id="headline"></p>
+    <p id="tagline" class="tag"></p>
+    <div class="cta"><a class="btn" href="#projects-s">Explore my work</a><a class="btn ghost" href="#experience">Discover my journey</a><a class="btn ghost" id="resume" download>Download my resume</a><a class="btn ghost" href="#contact">Let's connect</a></div>
+    <p class="hint">The 3D map is GSLTS (centre) feeding 3 downstream systems (amber) across 4 regions. Move your pointer to turn it.</p>
+  </div>
+</section>
+<section id="about"><h2>About</h2><p class="wide" id="summary"></p>
+  <p class="wide">My work sits between the business and the build: writing requirements and business rules, checking them against real data with SQL and API calls, and carrying them through UAT.</p></section>
+<section id="experience"><h2>Experience</h2><ol id="timeline" class="timeline"></ol></section>
+<section id="projects-s"><h2>Projects</h2><div id="projects"></div></section>
+<section id="skills"><h2>Skills</h2><div id="skills" class="grid"></div><h3 class="sub">Tools</h3><p id="tools" class="wide"></p></section>
+<section id="education"><h2>Education and certifications</h2><div id="edu"></div></section>
+<section id="ask"><h2>Ask my assistant</h2>
+  <p class="wide">Answers come only from my CV, so nothing is invented.</p>
+  <div class="chat"><div id="log" class="log" aria-live="polite"></div>
+    <div class="chips"><button class="chip">What are their strongest skills?</button><button class="chip">What projects have they completed?</button><button class="chip">Why should I hire them?</button></div>
+    <form id="chat"><label for="q" class="sr">Your question</label><input id="q" autocomplete="off" placeholder="Ask about skills, projects, results…"><button class="btn">Ask</button></form></div></section>
+<section id="contact"><h2>Contact</h2>
+  <p class="wide"><a id="mail"></a> · <a id="tel"></a></p>
+  <form id="cform" class="cform">
+    <label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label>
+    <label>Subject<input name="subject"></label><label>Message<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn">Open in my email app</button><p id="cstatus" role="status"></p></form></section>
+</main>
+<footer>© <span id="year"></span> Mohammad Sadiq M</footer>
+<script type="module" src="js/app.js"></script>
+</body></html>
